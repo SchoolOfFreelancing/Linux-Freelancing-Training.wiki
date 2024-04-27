@@ -1,20 +1,12 @@
 Welcome to the Freelancing-On-Linux wiki! 
 
-Start freelancing as a Linux system administrator with guaranteed minimum income🐧
+Start Freelancing as a Linux System Administrator 🐧
 
-Enroll in our freelancing on Linux training and get guaranteed minimum income (GMI) by attending all sessions regularly and not drop out from training!
+Join our online hands-on training and navigate the world of freelancing with confidence 🚀 
 
-📢 Focus: Linux system administration
-📢 Duration: 6 months
-📢 Participation fee: $300
-📢 GMI: Yes, if you meet the requirements
-📢 Training time: 10 PM to 12 AM GMT+6
-📢 Target Marketplace: Fiverr | Upwork | Guru.com | Freelancer.com | PPH
-
-Visit training pipeline at schooloffreelancing.com 
-
-Contact WhatsApp https://wa.link/nll00i
-
-#linux #freelancing #freelancer
-#freelance #training #ubuntu
-#git #upwork #fiverr
+📢 Training: Freelancing On Linux
+📢 Focus: Linux System Administration 
+📢 Duration: 6 Months
+📢 Training Time: 10:00 PM to 11:59 PM GMT+6
+📢 Target Marketplace: Guru.com | Freelancer.com | Upwork.com
+📢 Guaranteed Minimum Income: Yes, (GMI) Based On Two Conditions 
