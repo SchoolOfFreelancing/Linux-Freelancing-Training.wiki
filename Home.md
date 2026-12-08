@@ -1,6 +1,4 @@
-# Linux Freelancing Training Modules
-
-Welcome to the official Linux Freelancing Training Wiki.
+Welcome to the official Linux Freelancing Training Modules Wiki.
 
 Start your training here. All training modules are organized session by session.
 
