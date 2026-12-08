@@ -1,12 +1,7 @@
-Welcome to the Freelancing-On-Linux wiki! 
+Welcome to the Linux Freelancing Training wiki! 
 
-Start Freelancing as a Linux System Administrator 🐧
+Start Linux Freelancing Training From Here. All training modules are listed as session wise. 
 
-Join our online hands-on training and navigate the world of freelancing with confidence 🚀 
+Any training sessions will reviewed by mentor before market as finished and move next session. 
 
-📢 Training: Freelancing On Linux
-📢 Focus: Linux System Administration 
-📢 Duration: 6 Months
-📢 Training Time: 10:00 PM to 11:59 PM GMT+6
-📢 Target Marketplace: Guru.com | Freelancer.com | Upwork.com
-📢 Guaranteed Minimum Income: Yes, (GMI) Based On Two Conditions 
+For report or update any session create Issues under this repository.
