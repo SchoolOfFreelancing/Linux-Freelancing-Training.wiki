@@ -7,108 +7,69 @@ Ubuntu Linux Fundamentals & Environment Setup
 
 By the end of this session, you should be able to:
 
-- Understand the fundamentals of Linux and its architecture.
-- Set up an Ubuntu Linux desktop and cloud server.
-- Identify Linux distributions and Ubuntu release versions.
-- Understand Ubuntu's development, maintenance, and lifecycle.
-- Navigate official Linux and Ubuntu documentation and resources.
+- Understand Linux fundamentals and architecture.
+- Set up an Ubuntu desktop and cloud server.
+- Understand Linux distributions, Ubuntu releases, and lifecycle.
+- Use official documentation to solve problems.
 
 ## 2. Practical Environment Setup
 
-### Task 1: Install Ubuntu Desktop Locally
+### Task 1: Install Ubuntu Desktop
 
-- Download the [Ubuntu 24.04.2 Desktop ISO](https://releases.ubuntu.com/noble/ubuntu-24.04.2-desktop-amd64.iso).
-- Install Ubuntu Desktop on your local PC.
-- [Adjust Ubuntu Software Mirrors](https://youtu.be/xq8B9EL8Ly8).
-- Follow the [Ubuntu Default Settings Guide](https://youtu.be/IxmYFA9vneo).
-- Complete the recommended post-installation configuration: **Things to Do After Installing Ubuntu 24.04.2 Desktop Linux**.
+- Download the [[Ubuntu 24.04.2 Desktop ISO](https://releases.ubuntu.com/noble/ubuntu-24.04.2-desktop-amd64.iso)](https://releases.ubuntu.com/noble/ubuntu-24.04.2-desktop-amd64.iso) and install it on your PC.
+- [[Adjust Software Mirrors](https://youtu.be/xq8B9EL8Ly8)](https://youtu.be/xq8B9EL8Ly8) and follow the [[Default Settings Guide](https://youtu.be/IxmYFA9vneo)](https://youtu.be/IxmYFA9vneo).
+- Complete **Things to Do After Installing Ubuntu 24.04.2 Desktop Linux**.
 
 ### Task 2: Deploy an Ubuntu Cloud Server
 
-- Create an account on [DigitalOcean](https://try.digitalocean.com/freetrialoffer/).
-- Deploy an Ubuntu 24.04.2 LTS (Noble Numbat) Linux server.
-- Connect from your local Ubuntu Desktop terminal to your Ubuntu Cloud Server using SSH.
-- Complete the recommended post-installation configuration: **Things to Do After Installing Ubuntu 24.04.2 Desktop Linux server**.
-- Familiarize yourself with the cloud server dashboard and basic server information.
-
-**SSH Practice:**
-
-Example:
+- Create a [[DigitalOcean](https://try.digitalocean.com/freetrialoffer/)](https://try.digitalocean.com/freetrialoffer/) account and deploy an Ubuntu 24.04.2 LTS (Noble Numbat) server.
+- Find your server's public IP and connect from your local terminal:
 
 ```bash
 ssh root@YOUR_SERVER_PUBLIC_IP
 ```
 
-- Identify your cloud server's public IP address.
-- Verify that you are connected to the remote server.
-- Exit the SSH session and return to your local terminal.
-- Understand SSH authentication and server access credentials.
+- Verify the connection, then exit.
+- Understand SSH authentication and access credentials.
+- Complete **Things to Do After Installing Ubuntu 24.04.2 Linux Server**, and explore the server dashboard.
 
 ## 3. Linux Fundamentals and Research
 
-Study the following topics and understand the concepts behind them.
+### Task 3: Understand Linux
 
-### Task 4: Understand Linux
+- What is Linux, and how is it developed and structured?
+- Watch [[How Linux Is Built](https://youtu.be/yVpbFMhOAwE)](https://youtu.be/yVpbFMhOAwE) and explore [[Linux Distributions](https://en.wikipedia.org/wiki/List_of_Linux_distributions)](https://en.wikipedia.org/wiki/List_of_Linux_distributions).
 
-- What is Linux?
-- How is Linux developed and structured?
-- [How Linux Is Built](https://youtu.be/yVpbFMhOAwE).
-- Explore the [List of Linux Distributions](https://en.wikipedia.org/wiki/List_of_Linux_distributions).
+### Task 4: Ubuntu Releases and Canonical
 
-### Task 5: Understand Ubuntu Releases and Lifecycle
+- Study the [[Release History](https://wiki.ubuntu.com/Releases)](https://wiki.ubuntu.com/Releases), [[Release Cycle](https://ubuntu.com/about/release-cycle)](https://ubuntu.com/about/release-cycle), support periods, and End of Life (EOL).
+- Research [[Canonical's](https://canonical.com/)](https://canonical.com/) role, revenue sources, and how Ubuntu is maintained.
 
-- Explore the [Ubuntu Release History](https://wiki.ubuntu.com/Releases).
-- Understand Ubuntu's release versions and support periods.
-- Study the [Ubuntu Release Cycle](https://ubuntu.com/about/release-cycle).
-- Understand the meaning of End of Life (EOL).
+### Task 5: Source Code and Troubleshooting
 
-### Task 6: Research the Ubuntu Project
+- Find Ubuntu's source code and official documentation.
+- Understand packages and software repositories.
+- Learn how to troubleshoot and report a new Ubuntu bug when Google and AI offer no solution.
+- Use the [[Ubuntu Q&A Reference](https://docs.google.com/document/d/1yppkiI7CgknAN5UVPmYpn-oGBADUD3n6wbAWnpULsvU/edit?usp=sharing)](https://docs.google.com/document/d/1yppkiI7CgknAN5UVPmYpn-oGBADUD3n6wbAWnpULsvU/edit?usp=sharing).
 
-- Identify the company behind the Ubuntu project: [Canonical](https://canonical.com/).
-- Research Canonical's role in Ubuntu development.
-- Understand how the Ubuntu project and Canonical generate revenue.
-- Explore how Ubuntu is maintained and supported.
+### Task 6: Linux for Freelancing
 
-### Task 7: Explore Ubuntu Source Code and Documentation
+- Explain: **Why do we use Ubuntu instead of macOS or Windows in this training?** Consider servers, cloud, open source, command-line skills, and client needs.
 
-Research:
+## 4. Mentor Assessment
 
-- Where Ubuntu's source code is hosted.
-- How Ubuntu packages and software repositories work.
-- Where to find official technical documentation.
-- How to report and troubleshoot today generated Ubuntu bug when there is no solutions doing googling and AI Help! 
-
-For additional Ubuntu questions and answers, use this [Ubuntu Q&A Reference](https://docs.google.com/document/d/1yppkiI7CgknAN5UVPmYpn-oGBADUD3n6wbAWnpULsvU/edit?usp=sharing).
-
-### Task 8: Linux for Freelancing
-
-Research and prepare an explanation:
-
-**Why do we use Ubuntu Linux instead of macOS or Windows in this Linux Freelancing Training?**
-
-Consider server administration, cloud infrastructure, open-source technologies, command-line skills, and real-world client requirements.
-
-## 4. Practical Exercises and Assessment
-
-Complete the following activities:
-
-1. Demonstrate your Ubuntu Desktop environment to your mentor.
-2. Explain the difference between a Linux distribution and the Linux kernel.
-3. Explain Ubuntu releases, support periods, and End of Life.
-4. Identify Canonical and explain its role in the Ubuntu project.
-5. Explain why Ubuntu is relevant to Linux system administration freelancing.
-6. Demonstrate how you find solutions to an Ubuntu technical problem using official documentation and online resources.
-7. Demonstrate an SSH connection from your local Ubuntu Desktop to your cloud server.
-
-**Mentor Assessment:** Your mentor will ask questions and evaluate your understanding of the topics covered in this session.
+1. Demonstrate your Ubuntu Desktop and an SSH connection to your cloud server.
+2. Explain the difference between the Linux kernel and a distribution.
+3. Explain Ubuntu releases, support, EOL, and Canonical's role.
+4. Explain why Ubuntu matters for system administration freelancing.
+5. Show how you solve an Ubuntu problem using official and online resources.
 
 ## 5. Daily Practice
 
-Use Ubuntu as your primary learning environment every day.
+Use Ubuntu daily as your primary learning environment. Explore it, and build the habit of solving problems independently.
 
-- Practice navigating the Ubuntu Desktop.
-- Explore system settings and installed applications.
-- Become comfortable with the Linux environment.
-- Develop the habit of researching and solving technical problems independently.
+**Completion Requirement:** Finish all tasks and pass your mentor's review before proceeding to [[Session 2](https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training/wiki/Session-2)](https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training/wiki/Session-2).
 
-**Session Completion Requirement:** Complete the practical setup, research topics, and exercises. Your mentor must review your understanding before you proceed to [Session 2](https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training/wiki/Session-2).
+---
+
+**Before publishing:** check the ISO link. 24.04.2 is an older point release, so the link may no longer work. Consider pointing students to the latest [[24.04 download](https://releases.ubuntu.com/noble/)](https://releases.ubuntu.com/noble/), or updating the session to 26.04 LTS if your videos and guides still apply.
