@@ -1,4 +1,4 @@
-# Session 1: Ubuntu Linux Fundamentals & Environment Setup
+Ubuntu Linux Fundamentals & Environment Setup
 
 **Session Duration:** Maximum 2 Hours  
 **Learning Method:** Hands-on Training + Independent Research
