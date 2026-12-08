@@ -1,6 +1,7 @@
-Ubuntu Linux Fundamentals & Environment Setup
+# Ubuntu Linux Fundamentals & Environment Setup
 
-**Session Duration:** Maximum 2 Hours  
+**Session Duration:** Maximum 2 Hours
+
 **Learning Method:** Hands-on Training + Independent Research
 
 ## 1. Learning Objectives
@@ -16,13 +17,13 @@ By the end of this session, you should be able to:
 
 ### Task 1: Install Ubuntu Desktop
 
-- Download the [[Ubuntu 24.04.2 Desktop ISO](https://releases.ubuntu.com/noble/ubuntu-24.04.2-desktop-amd64.iso)](https://releases.ubuntu.com/noble/ubuntu-24.04.2-desktop-amd64.iso) and install it on your PC.
-- [[Adjust Software Mirrors](https://youtu.be/xq8B9EL8Ly8)](https://youtu.be/xq8B9EL8Ly8) and follow the [[Default Settings Guide](https://youtu.be/IxmYFA9vneo)](https://youtu.be/IxmYFA9vneo).
+- Download the [Ubuntu 24.04.2 Desktop ISO](https://releases.ubuntu.com/noble/ubuntu-24.04.2-desktop-amd64.iso) and install it on your PC.
+- [Adjust Software Mirrors](https://youtu.be/xq8B9EL8Ly8) and follow the [Default Settings Guide](https://youtu.be/IxmYFA9vneo).
 - Complete **Things to Do After Installing Ubuntu 24.04.2 Desktop Linux**.
 
 ### Task 2: Deploy an Ubuntu Cloud Server
 
-- Create a [[DigitalOcean](https://try.digitalocean.com/freetrialoffer/)](https://try.digitalocean.com/freetrialoffer/) account and deploy an Ubuntu 24.04.2 LTS (Noble Numbat) server.
+- Create a [DigitalOcean](https://try.digitalocean.com/freetrialoffer/) account and deploy an Ubuntu 24.04 LTS (Noble Numbat) server.
 - Find your server's public IP and connect from your local terminal:
 
 ```bash
@@ -38,19 +39,19 @@ ssh root@YOUR_SERVER_PUBLIC_IP
 ### Task 3: Understand Linux
 
 - What is Linux, and how is it developed and structured?
-- Watch [[How Linux Is Built](https://youtu.be/yVpbFMhOAwE)](https://youtu.be/yVpbFMhOAwE) and explore [[Linux Distributions](https://en.wikipedia.org/wiki/List_of_Linux_distributions)](https://en.wikipedia.org/wiki/List_of_Linux_distributions).
+- Watch [How Linux Is Built](https://youtu.be/yVpbFMhOAwE) and explore [Linux Distributions](https://en.wikipedia.org/wiki/List_of_Linux_distributions).
 
 ### Task 4: Ubuntu Releases and Canonical
 
-- Study the [[Release History](https://wiki.ubuntu.com/Releases)](https://wiki.ubuntu.com/Releases), [[Release Cycle](https://ubuntu.com/about/release-cycle)](https://ubuntu.com/about/release-cycle), support periods, and End of Life (EOL).
-- Research [[Canonical's](https://canonical.com/)](https://canonical.com/) role, revenue sources, and how Ubuntu is maintained.
+- Study the [Release History](https://wiki.ubuntu.com/Releases), [Release Cycle](https://ubuntu.com/about/release-cycle), support periods, and End of Life (EOL).
+- Research [Canonical's](https://canonical.com/) role, revenue sources, and how Ubuntu is maintained.
 
 ### Task 5: Source Code and Troubleshooting
 
 - Find Ubuntu's source code and official documentation.
 - Understand packages and software repositories.
 - Learn how to troubleshoot and report a new Ubuntu bug when Google and AI offer no solution.
-- Use the [[Ubuntu Q&A Reference](https://docs.google.com/document/d/1yppkiI7CgknAN5UVPmYpn-oGBADUD3n6wbAWnpULsvU/edit?usp=sharing)](https://docs.google.com/document/d/1yppkiI7CgknAN5UVPmYpn-oGBADUD3n6wbAWnpULsvU/edit?usp=sharing).
+- Use the [Ubuntu Q&A Reference](https://docs.google.com/document/d/1yppkiI7CgknAN5UVPmYpn-oGBADUD3n6wbAWnpULsvU/edit?usp=sharing).
 
 ### Task 6: Linux for Freelancing
 
@@ -68,8 +69,6 @@ ssh root@YOUR_SERVER_PUBLIC_IP
 
 Use Ubuntu daily as your primary learning environment. Explore it, and build the habit of solving problems independently.
 
-**Completion Requirement:** Finish all tasks and pass your mentor's review before proceeding to [[Session 2](https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training/wiki/Session-2)](https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training/wiki/Session-2).
-
 ---
 
-**Before publishing:** check the ISO link. 24.04.2 is an older point release, so the link may no longer work. Consider pointing students to the latest [[24.04 download](https://releases.ubuntu.com/noble/)](https://releases.ubuntu.com/noble/), or updating the session to 26.04 LTS if your videos and guides still apply.
+**Completion Requirement:** Finish all tasks and pass your mentor's review before proceeding to [Session 2](https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training/wiki/Session-2).
