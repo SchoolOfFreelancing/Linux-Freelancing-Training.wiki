@@ -1,4 +1,4 @@
-# Session 1: Ubuntu Linux Fundamentals & Environment Setup
+Session 1: Ubuntu Linux Fundamentals & Environment Setup
 
 Setup [Digital Ocean](https://try.digitalocean.com/freetrialoffer/) account and deploy Ubuntu 24.04.2 (Noble Numbat) Linux server
 Setup local PC using Ubuntu 24.04.2 (Noble Numbat) Desktop using this[ ISO](https://releases.ubuntu.com/noble/ubuntu-24.04.2-desktop-amd64.iso) file. 
