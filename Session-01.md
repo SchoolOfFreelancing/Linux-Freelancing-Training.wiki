@@ -71,4 +71,4 @@ Use Ubuntu daily as your primary learning environment. Explore it, and build the
 
 ---
 
-**Completion Requirement:** Finish all tasks and pass your mentor's review before proceeding to [Session 2](https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training/wiki/Session-2).
+**Completion Requirement:** Finish all tasks and pass your mentor's review before proceeding to [Session 2](https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training/wiki/Session-02).
