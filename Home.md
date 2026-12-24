@@ -7,4 +7,4 @@ Start your training here. All training modules are organized session by session.
 - Your mentor will review your progress before you proceed to the next session.
 - For questions, corrections, or updates, create an [Issue](https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training/issues) in this repository.
 
-**Start here:** [Session 1](https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training/wiki/Session-1)
+**Start here:** [Session 01](https://github.com/SchoolOfFreelancing/Linux-Freelancing-Training/wiki/Session-01)
